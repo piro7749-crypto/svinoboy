@@ -1,0 +1,10 @@
+{
+  "package": "games.svinoboy.island",
+  "versionCode": 11,
+  "versionName": "1.5.5",
+  "site": "https://piro7749-crypto.github.io/svinoboy/",
+  "notes": "Игра проверяет обновления на GitHub Pages. Если сайт недоступен, она по очереди проверит Netlify и Cloudflare.",
+  "file": "Svinoboy-1.5.5.apk",
+  "bytes": 844456,
+  "sha256": "b3fa8399846ae5911f24b74a9fb155e9c1eb6b5d617c64c5bcd659fd825c3365"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://piro7749-crypto.github.io/svinoboy/sitemap.xml
