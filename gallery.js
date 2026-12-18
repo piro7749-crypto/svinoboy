@@ -25,3 +25,19 @@ overlay.onkeydown=e=>{
  if(e.key==='ArrowRight')change(index+1);
 };
 overlay.onclick=e=>{if(e.target===overlay)overlay.close()};
+
+// Svinoboy 1.6.9
+const hero17=select('.hero'),model17=select('.model17'),skins17=Array.from(document.querySelectorAll('.looks button'));
+let pink17=true;
+function setSkin17(style){
+ hero17.dataset.look=style;
+ for(const btn of skins17)btn.setAttribute('aria-pressed',String(btn.dataset.look===style));
+ const horror=style==='night',img=model17.querySelector('img');
+ model17.disabled=horror;
+ if(style==='classic')return;
+ img.src=horror?'pig-night.webp':pink17?'pig-pink.webp':'pig-real.webp';
+ img.alt=horror?'Свинья из режима «Хоррор»':pink17?'Светлый Брызгун':'Рыжий Таран';
+ model17.setAttribute('aria-label',horror?img.alt:img.alt+' · показать другую свинью');
+}
+for(const btn of skins17)btn.addEventListener('click',()=>setSkin17(btn.dataset.look));
+model17.addEventListener('click',()=>{pink17=!pink17;setSkin17('real')});

@@ -302,3 +302,37 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
+
+
+Svinoboy 1.6.9 — texture source credits
+Anatomy photographs from Wikimedia Commons. Images were resized, packed into a texture atlas and mapped to original 3D meshes. Colour, lighting and surface detail are modified in the game. Individual source licences are listed below. The adapted anatomy textures are available under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+Porkbrain.jpg — Dcabrilo
+https://commons.wikimedia.org/wiki/File:Porkbrain.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Pig's heart.jpg — Pöllö
+https://commons.wikimedia.org/wiki/File:Pig%27s_heart.jpg
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Pig small intestine.jpg — Franklin Rainier
+https://commons.wikimedia.org/wiki/File:Pig_small_intestine.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Pork Shoulder, Coppa Cut (6853905869).jpg — Ryan Snyder
+https://commons.wikimedia.org/wiki/File:Pork_Shoulder,_Coppa_Cut_(6853905869).jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Pork liver.jpg — Fumikas Sagisavas
+https://commons.wikimedia.org/wiki/File:Pork_liver.jpg
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Domestic pig skeleton at MAV-USP.jpg — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva
+https://commons.wikimedia.org/wiki/File:Domestic_pig_skeleton_at_MAV-USP.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Domestic pig skull (Sus domesticus).jpg — Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva
+https://commons.wikimedia.org/wiki/File:Domestic_pig_skull_(Sus_domesticus).jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Texture atlas (18+) https://piro7749-crypto.github.io/svinoboy/anatomy169.webp
