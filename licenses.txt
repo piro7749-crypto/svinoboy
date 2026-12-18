@@ -336,3 +336,8 @@ https://commons.wikimedia.org/wiki/File:Domestic_pig_skull_(Sus_domesticus).jpg
 CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
 Texture atlas (18+) https://piro7749-crypto.github.io/svinoboy/anatomy169.webp
+
+Svinoboy 1.6.10 — Horror sound design
+Piglet Squeal 01 by FoleyHaven, pitch-modulated, layered with pig calls and reverberated. CC0 1.0
+https://commons.wikimedia.org/wiki/File:618483_foleyhaven_piglet-squeal-01.flac
+https://creativecommons.org/publicdomain/zero/1.0/

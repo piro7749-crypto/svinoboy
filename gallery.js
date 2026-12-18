@@ -26,7 +26,7 @@ overlay.onkeydown=e=>{
 };
 overlay.onclick=e=>{if(e.target===overlay)overlay.close()};
 
-// Svinoboy 1.6.9
+// Svinoboy 1.6.10
 const hero17=select('.hero'),model17=select('.model17'),skins17=Array.from(document.querySelectorAll('.looks button'));
 let pink17=true;
 function setSkin17(style){
@@ -35,7 +35,7 @@ function setSkin17(style){
  const horror=style==='night',img=model17.querySelector('img');
  model17.disabled=horror;
  if(style==='classic')return;
- img.src=horror?'pig-night.webp':pink17?'pig-pink.webp':'pig-real.webp';
+ img.src=horror?'pig-night.webp?v=1610':pink17?'pig-pink.webp?v=1610':'pig-real.webp?v=1610';
  img.alt=horror?'Свинья из режима «Хоррор»':pink17?'Светлый Брызгун':'Рыжий Таран';
  model17.setAttribute('aria-label',horror?img.alt:img.alt+' · показать другую свинью');
 }
