@@ -1,10 +1,10 @@
 {
   "package": "games.svinoboy.island",
-  "versionCode": 18,
-  "versionName": "1.6.12",
+  "versionCode": 19,
+  "versionName": "1.6.13",
   "site": "https://piro7749-crypto.github.io/svinoboy/",
-  "notes": "Свинобой 1.6.12. Исправлен запуск игры на Android. Установи APK поверх предыдущей версии. Не удаляй игру и не очищай данные.",
-  "file": "Svinoboy-1.6.12.apk",
-  "bytes": 3244712,
-  "sha256": "b65e921403769ac1f920c4733782898696317a57a6da3cf39d0c9baaf6a36cf6"
+  "notes": "Свинобой 1.6.13. Сброс острова теперь требует подтверждения. На карте появился поиск припасов. При продолжении игры восстанавливается выбранное оружие. Установи APK поверх предыдущей версии.",
+  "file": "Svinoboy-1.6.13.apk",
+  "bytes": 3248808,
+  "sha256": "f2e02b0768ac83381e80a1fd73f208d6ebfcda26041ad7d777e5a4636a0a98db"
 }
