@@ -1,10 +1,10 @@
 {
   "package": "games.svinoboy.island",
-  "versionCode": 20,
-  "versionName": "1.6.14",
+  "versionCode": 21,
+  "versionName": "1.8.0",
   "site": "https://piro7749-crypto.github.io/svinoboy/",
-  "notes": "Свинобой 1.6.14. Исправлены наложения в бою. Появились индикаторы подготовки атак и восстановления рывка. Прогресс острова виден в меню. Установи APK поверх предыдущей версии.",
-  "file": "Svinoboy-1.6.14.apk",
-  "bytes": 3248808,
-  "sha256": "d6adede909848c5ebb4ca932878abe793a764b6f56298aa33ed3d2634eb3ef38"
+  "notes": "Свинобой 1.8.0. Операция «Маяк». Шесть операций, новая арена, полигон и улучшенная навигация. Установи APK поверх предыдущей версии.",
+  "file": "Svinoboy-1.8.0.apk",
+  "bytes": 3289768,
+  "sha256": "062aeedf8261b04646ebe980051d21d9cb74f4472d3ee7f6d8c45dfe808f1224"
 }
