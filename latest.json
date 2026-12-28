@@ -1,10 +1,10 @@
 {
   "package": "games.svinoboy.island",
-  "versionCode": 21,
-  "versionName": "1.8.0",
+  "versionCode": 22,
+  "versionName": "1.9.0",
   "site": "https://piro7749-crypto.github.io/svinoboy/",
-  "notes": "Свинобой 1.8.0. Операция «Маяк». Шесть операций, новая арена, полигон и улучшенная навигация. Установи APK поверх предыдущей версии.",
-  "file": "Svinoboy-1.8.0.apk",
-  "bytes": 3289768,
-  "sha256": "062aeedf8261b04646ebe980051d21d9cb74f4472d3ee7f6d8c45dfe808f1224"
+  "notes": "Свинобой 1.9.0. Новые 3D-модели, материалы и анимации, объёмный свет, свечение и частицы. Обновлены звуки и попадания по целям. Установи APK поверх текущей версии.",
+  "file": "Svinoboy-1.9.0.apk",
+  "bytes": 3506856,
+  "sha256": "04a70f00efe0429c3303c98de00713ac8d66c8839cac77b4eaf7db1498aba63b"
 }
